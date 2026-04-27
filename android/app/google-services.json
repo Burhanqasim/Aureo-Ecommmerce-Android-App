@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "627705053696",
+    "project_id": "aureoecomapp",
+    "storage_bucket": "aureoecomapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:627705053696:android:49d326765bfb8e68a28ee5",
+        "android_client_info": {
+          "package_name": "com.aureo.aureo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDv7T3dlH0GBRv2aoiE4_2t7jGU1RpfIdY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
